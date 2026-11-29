@@ -1,0 +1,15 @@
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/obj/Debug/net10.0/Opdracht 11.20.GeneratedMSBuildEditorConfig.editorconfig
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/obj/Debug/net10.0/Opdracht 11.20.AssemblyInfoInputs.cache
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/obj/Debug/net10.0/Opdracht 11.20.AssemblyInfo.cs
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/obj/Debug/net10.0/Opdracht 11.20.csproj.CoreCompileInputs.cache
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/obj/Debug/net10.0/Opdracht 11.20.sourcelink.json
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/bin/Debug/net10.0/Opdracht 11.20
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/bin/Debug/net10.0/Opdracht 11.20.deps.json
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/bin/Debug/net10.0/Opdracht 11.20.runtimeconfig.json
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/bin/Debug/net10.0/Opdracht 11.20.dll
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/bin/Debug/net10.0/Opdracht 11.20.pdb
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/obj/Debug/net10.0/Opdracht 11.20.dll
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/obj/Debug/net10.0/refint/Opdracht 11.20.dll
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/obj/Debug/net10.0/Opdracht 11.20.pdb
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/obj/Debug/net10.0/Opdracht 11.20.genruntimeconfig.cache
+/home/nekotiator/RiderProjects/c-sharp-basis/Opdracht 11.20/obj/Debug/net10.0/ref/Opdracht 11.20.dll
