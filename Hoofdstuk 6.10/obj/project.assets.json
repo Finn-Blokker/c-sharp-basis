@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 3,
   "targets": {
     "net10.0": {}
   },
@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/nekotiator/RiderProjects/C_sharp_basis/Hoofdstuk 6.10/Hoofdstuk 6.10.csproj",
+      "projectUniqueName": "/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 6.10/Hoofdstuk 6.10.csproj",
       "projectName": "Hoofdstuk 6.10",
-      "projectPath": "/home/nekotiator/RiderProjects/C_sharp_basis/Hoofdstuk 6.10/Hoofdstuk 6.10.csproj",
+      "projectPath": "/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 6.10/Hoofdstuk 6.10.csproj",
       "packagesPath": "/home/nekotiator/.nuget/packages/",
-      "outputPath": "/home/nekotiator/RiderProjects/C_sharp_basis/Hoofdstuk 6.10/obj/",
+      "outputPath": "/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 6.10/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/nekotiator/.nuget/NuGet/NuGet.Config"
@@ -45,7 +45,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.400"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
       "net10.0": {
@@ -62,12 +62,18 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[10.0.14, 10.0.14]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.114/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

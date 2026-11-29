@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "VJUzUgeysys=",
+  "success": true,
+  "projectFilePath": "/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/Hoofdstuk 11.19.csproj",
+  "expectedPackageFiles": [
+    "/home/nekotiator/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}

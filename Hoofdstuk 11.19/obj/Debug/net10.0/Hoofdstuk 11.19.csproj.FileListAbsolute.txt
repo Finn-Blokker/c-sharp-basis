@@ -1,0 +1,15 @@
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/bin/Debug/net10.0/Hoofdstuk 11.19
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/bin/Debug/net10.0/Hoofdstuk 11.19.deps.json
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/bin/Debug/net10.0/Hoofdstuk 11.19.runtimeconfig.json
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/bin/Debug/net10.0/Hoofdstuk 11.19.dll
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/bin/Debug/net10.0/Hoofdstuk 11.19.pdb
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/obj/Debug/net10.0/Hoofdstuk 11.19.GeneratedMSBuildEditorConfig.editorconfig
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/obj/Debug/net10.0/Hoofdstuk 11.19.AssemblyInfoInputs.cache
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/obj/Debug/net10.0/Hoofdstuk 11.19.AssemblyInfo.cs
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/obj/Debug/net10.0/Hoofdstuk 11.19.csproj.CoreCompileInputs.cache
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/obj/Debug/net10.0/Hoofdstuk 11.19.sourcelink.json
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/obj/Debug/net10.0/Hoofdstuk 11.19.dll
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/obj/Debug/net10.0/refint/Hoofdstuk 11.19.dll
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/obj/Debug/net10.0/Hoofdstuk 11.19.pdb
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/obj/Debug/net10.0/Hoofdstuk 11.19.genruntimeconfig.cache
+/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 11.19/obj/Debug/net10.0/ref/Hoofdstuk 11.19.dll

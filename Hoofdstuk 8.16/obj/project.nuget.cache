@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "u75Eg0oBokQ=",
+  "dgSpecHash": "XEkoO78s5IA=",
   "success": true,
-  "projectFilePath": "/home/nekotiator/RiderProjects/C_sharp_basis/Hoofdstuk 8.16/Hoofdstuk 8.16.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "/home/nekotiator/RiderProjects/c-sharp-basis/Hoofdstuk 8.16/Hoofdstuk 8.16.csproj",
+  "expectedPackageFiles": [
+    "/home/nekotiator/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
   "logs": []
 }
