@@ -1,40 +1,40 @@
 ﻿Console.WriteLine("=== Kassa ===");
 
 Console.Write("Productnaam: ");
-string a = Console.ReadLine() ?? "";
+string productnaam = Console.ReadLine() ?? "";
 
 Console.Write("Prijs per stuk: ");
-decimal b = decimal.Parse(Console.ReadLine() ?? "");
+decimal prijs_per_stuk = decimal.Parse(Console.ReadLine() ?? "");
 
 Console.Write("Aantal: ");
-int c = int.Parse(Console.ReadLine() ?? "");
+int aantal = int.Parse(Console.ReadLine() ?? "");
 
-decimal d = b * c;
-decimal e = 0;
+decimal prijs_x_aantal = prijs_per_stuk * aantal;
+decimal korting = 0;
 
-if (d >= 100)
+if (prijs_x_aantal >= 100)
 {
-    e = d * 0.10m;
+    korting = prijs_x_aantal * 0.10m;
 }
-else if (d >= 50)
+else if (prijs_x_aantal >= 50)
 {
-    e = d * 0.05m;
+    korting = prijs_x_aantal * 0.05m;
 }
 
-decimal f = d - e;
-decimal g = f * 0.21m;
-decimal h = f + g;
+decimal bedrag_excl = prijs_x_aantal - korting;
+decimal bedrag_incl = bedrag_excl * 0.21m;
+decimal bedrag_totaal = bedrag_excl + bedrag_incl;
 
 Console.WriteLine();
 Console.WriteLine("==========================");
 Console.WriteLine("         KASSABON");
 Console.WriteLine("==========================");
-Console.WriteLine("Product: " + a);
-Console.WriteLine("Prijs per stuk: " + b.ToString("C"));
-Console.WriteLine("Aantal: " + c);
-Console.WriteLine("Subtotaal: " + d.ToString("C"));
-Console.WriteLine("Korting: " + e.ToString("C"));
-Console.WriteLine("BTW: " + g.ToString("C"));
+Console.WriteLine("Product: " + productnaam);
+Console.WriteLine("Prijs per stuk: " + prijs_per_stuk.ToString("C"));
+Console.WriteLine("Aantal: " + aantal);
+Console.WriteLine("Subtotaal: " + prijs_x_aantal.ToString("C"));
+Console.WriteLine("Korting: " + korting.ToString("C"));
+Console.WriteLine("BTW: " + bedrag_incl.ToString("C"));
 Console.WriteLine("--------------------------");
-Console.WriteLine("Te betalen: " + h.ToString("C"));
+Console.WriteLine("Te betalen: " + bedrag_totaal.ToString("C"));
 Console.WriteLine("==========================");
