@@ -40,6 +40,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hoofdstuk 11.19", "Hoofdstu
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Opdracht 11.20", "Opdracht 11.20\Opdracht 11.20.csproj", "{3CA01E79-FD98-4465-B7C5-D07D0379117A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "versiebeer-refactoring", "versiebeer-refactoring\versiebeer-refactoring.csproj", "{960B03B5-6736-48A3-9AFD-F80DA4E01853}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -126,5 +128,9 @@ Global
 		{3CA01E79-FD98-4465-B7C5-D07D0379117A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3CA01E79-FD98-4465-B7C5-D07D0379117A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3CA01E79-FD98-4465-B7C5-D07D0379117A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{960B03B5-6736-48A3-9AFD-F80DA4E01853}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{960B03B5-6736-48A3-9AFD-F80DA4E01853}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{960B03B5-6736-48A3-9AFD-F80DA4E01853}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{960B03B5-6736-48A3-9AFD-F80DA4E01853}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

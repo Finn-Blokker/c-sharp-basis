@@ -11,10 +11,10 @@ class opdracht_10
             {
                 continue;
             }
-            if (getal != 4)
-            {
+            // if (getal != 4)
+            // {
                 Console.WriteLine($"{getal}");
-            }
+            // }
              
         }
     }

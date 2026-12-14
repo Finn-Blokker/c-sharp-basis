@@ -1,0 +1,15 @@
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/bin/Debug/net10.0/versiebeer-refactoring
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/bin/Debug/net10.0/versiebeer-refactoring.deps.json
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/bin/Debug/net10.0/versiebeer-refactoring.runtimeconfig.json
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/bin/Debug/net10.0/versiebeer-refactoring.dll
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/bin/Debug/net10.0/versiebeer-refactoring.pdb
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/obj/Debug/net10.0/versiebeer-refactoring.GeneratedMSBuildEditorConfig.editorconfig
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/obj/Debug/net10.0/versiebeer-refactoring.AssemblyInfoInputs.cache
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/obj/Debug/net10.0/versiebeer-refactoring.AssemblyInfo.cs
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/obj/Debug/net10.0/versiebeer-refactoring.csproj.CoreCompileInputs.cache
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/obj/Debug/net10.0/versiebeer-refactoring.sourcelink.json
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/obj/Debug/net10.0/versiebeer-refactoring.dll
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/obj/Debug/net10.0/refint/versiebeer-refactoring.dll
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/obj/Debug/net10.0/versiebeer-refactoring.pdb
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/obj/Debug/net10.0/versiebeer-refactoring.genruntimeconfig.cache
+/home/nekotiator/RiderProjects/c-sharp-basis/versiebeer-refactoring/obj/Debug/net10.0/ref/versiebeer-refactoring.dll

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Hoofdstuk 6.10")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fc228224ff04b93a9394e4fea1ffe377b250965f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0491e665e4cc145b2e07db9665aaa455a78a775f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Hoofdstuk 6.10")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Hoofdstuk 6.10")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

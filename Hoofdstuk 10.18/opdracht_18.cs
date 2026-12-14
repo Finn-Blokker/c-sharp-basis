@@ -6,8 +6,7 @@ internal class Program
     {
         List<Klant> klanten = Klant.Initialiseer();
 
-        foreach (Klant klant in klanten)
-        {
+        foreach (Klant klant in klanten){
             klant.ToonGegevens();
             Console.WriteLine();
         }
