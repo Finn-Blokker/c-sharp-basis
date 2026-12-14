@@ -16,7 +16,8 @@ decimal bedrag_excl = subtotaal - korting;
 
 decimal bedrag_BTW = BerekenBTW(bedrag_excl, korting);
 
-decimal bedrag_totaal = bedrag_excl + bedrag_BTW;
+decimal bedrag_totaal = BerekenTotaal(bedrag_excl, bedrag_BTW);
+
 
 static decimal BerekenSubtotaal(decimal prijs_per_stuk, int aantal)
 {
@@ -42,6 +43,10 @@ static decimal BerekenBTW(decimal bedrag_excl, decimal korting)
     return bedrag_excl * 0.21m;
 }
 
+static decimal BerekenTotaal(decimal bedrag_excl, decimal bedrag_BTW)
+{
+   return bedrag_excl + bedrag_BTW;
+}
 
 Console.WriteLine();
 Console.WriteLine("==========================");
