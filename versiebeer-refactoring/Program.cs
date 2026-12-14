@@ -12,10 +12,11 @@ int aantal = int.Parse(Console.ReadLine() ?? "");
 decimal subtotaal = BerekenSubtotaal(prijs_per_stuk, aantal);
 decimal korting = Berekenkorting(0, subtotaal);
 
-
 decimal bedrag_excl = subtotaal - korting;
-decimal bedrag_incl = bedrag_excl * 0.21m;
-decimal bedrag_totaal = bedrag_excl + bedrag_incl;
+
+decimal bedrag_BTW = BerekenBTW(bedrag_excl, korting);
+
+decimal bedrag_totaal = bedrag_excl + bedrag_BTW;
 
 static decimal BerekenSubtotaal(decimal prijs_per_stuk, int aantal)
 {
@@ -36,6 +37,12 @@ static decimal Berekenkorting(decimal korting, decimal subtotaal)
     return korting;
 }
 
+static decimal BerekenBTW(decimal bedrag_excl, decimal korting)
+{
+    return bedrag_excl * 0.21m;
+}
+
+
 Console.WriteLine();
 Console.WriteLine("==========================");
 Console.WriteLine("         KASSABON");
@@ -45,7 +52,7 @@ Console.WriteLine("Prijs per stuk: " + prijs_per_stuk.ToString("C"));
 Console.WriteLine("Aantal: " + aantal);
 Console.WriteLine("Subtotaal: " + subtotaal.ToString("C"));
 Console.WriteLine("Korting: " + korting.ToString("C"));
-Console.WriteLine("BTW: " + bedrag_incl.ToString("C"));
+Console.WriteLine("BTW: " + bedrag_BTW.ToString("C"));
 Console.WriteLine("--------------------------");
 Console.WriteLine("Te betalen: " + bedrag_totaal.ToString("C"));
 Console.WriteLine("==========================");

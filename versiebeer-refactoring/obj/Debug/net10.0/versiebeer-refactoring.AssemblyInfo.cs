@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("versiebeer-refactoring")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59aa16f2741cc60db7a8ce955aeef14e4026de4e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4416ce03999e35ee6b901ecaae19814f13582a70")]
 [assembly: System.Reflection.AssemblyProductAttribute("versiebeer-refactoring")]
 [assembly: System.Reflection.AssemblyTitleAttribute("versiebeer-refactoring")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
