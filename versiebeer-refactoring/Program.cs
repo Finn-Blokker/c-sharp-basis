@@ -48,17 +48,21 @@ static decimal BerekenTotaal(decimal bedrag_excl, decimal bedrag_BTW)
    return bedrag_excl + bedrag_BTW;
 }
 
-Console.WriteLine();
-Console.WriteLine("==========================");
-Console.WriteLine("         KASSABON");
-Console.WriteLine("==========================");
-Console.WriteLine("Product: " + productnaam);
-Console.WriteLine("Prijs per stuk: " + prijs_per_stuk.ToString("C"));
-Console.WriteLine("Aantal: " + aantal);
-Console.WriteLine("Subtotaal: " + subtotaal.ToString("C"));
-Console.WriteLine("Korting: " + korting.ToString("C"));
-Console.WriteLine("BTW: " + bedrag_BTW.ToString("C"));
-Console.WriteLine("--------------------------");
-Console.WriteLine("Te betalen: " + bedrag_totaal.ToString("C"));
-Console.WriteLine("==========================");
+ToonKassabon(productnaam, prijs_per_stuk, aantal, subtotaal, korting, bedrag_BTW, bedrag_totaal);
 
+static void ToonKassabon(string productnaam, decimal prijs_per_stuk, int aantal, decimal subtotaal, decimal korting, decimal bedrag_BTW, decimal bedrag_totaal)
+{
+    Console.WriteLine();
+    Console.WriteLine("==========================");
+    Console.WriteLine("         KASSABON");
+    Console.WriteLine("==========================");
+    Console.WriteLine("Product: " + productnaam);
+    Console.WriteLine("Prijs per stuk: " + prijs_per_stuk.ToString("C"));
+    Console.WriteLine("Aantal: " + aantal);
+    Console.WriteLine("Subtotaal: " + subtotaal.ToString("C"));
+    Console.WriteLine("Korting: " + korting.ToString("C"));
+    Console.WriteLine("BTW: " + bedrag_BTW.ToString("C"));
+    Console.WriteLine("--------------------------");
+    Console.WriteLine("Te betalen: " + bedrag_totaal.ToString("C"));
+    Console.WriteLine("==========================");
+}
