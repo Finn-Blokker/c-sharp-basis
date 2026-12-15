@@ -1,4 +1,10 @@
-﻿Console.WriteLine("=== Kassa ===");
+﻿const int korting_boven_honderd = 100;
+const int korting_boven_vijftig = 100;
+const double korting_percentage_vijftig = 0.05;
+const double korting_percentage_honderd = 0.10;
+const double btw_percentage = 0.21;
+
+Console.WriteLine("=== Kassa ===");
 
 Console.Write("Productnaam: ");
 string productnaam = Console.ReadLine() ?? "";
@@ -14,7 +20,7 @@ decimal korting = Berekenkorting(0, subtotaal);
 
 decimal bedrag_excl = subtotaal - korting;
 
-decimal bedrag_BTW = BerekenBTW(bedrag_excl, korting);
+decimal bedrag_BTW = BerekenBTW(bedrag_excl);
 
 decimal bedrag_totaal = BerekenTotaal(bedrag_excl, bedrag_BTW);
 
@@ -26,21 +32,21 @@ static decimal BerekenSubtotaal(decimal prijs_per_stuk, int aantal)
 
 static decimal Berekenkorting(decimal korting, decimal subtotaal)
 {
-    if (subtotaal >= 100)
+    if (subtotaal >= korting_boven_honderd)
     {
-        korting = subtotaal * 0.10m;
+        korting = subtotaal * Convert.ToDecimal(korting_percentage_honderd);
     }
-    else if (subtotaal >= 50)
+    else if (subtotaal >= korting_boven_vijftig)
     {
-        korting = subtotaal * 0.05m;
+        korting = subtotaal * Convert.ToDecimal(korting_percentage_vijftig);
     }
 
     return korting;
 }
 
-static decimal BerekenBTW(decimal bedrag_excl, decimal korting)
+static decimal BerekenBTW(decimal bedrag_excl)
 {
-    return bedrag_excl * 0.21m;
+    return bedrag_excl * Convert.ToDecimal(btw_percentage);
 }
 
 static decimal BerekenTotaal(decimal bedrag_excl, decimal bedrag_BTW)
