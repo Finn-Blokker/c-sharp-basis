@@ -1,5 +1,5 @@
 ﻿const int korting_boven_honderd = 100;
-const int korting_boven_vijftig = 100;
+const int korting_boven_vijftig = 50;
 const double korting_percentage_vijftig = 0.05;
 const double korting_percentage_honderd = 0.10;
 const double btw_percentage = 0.21;
@@ -9,11 +9,51 @@ Console.WriteLine("=== Kassa ===");
 Console.Write("Productnaam: ");
 string productnaam = Console.ReadLine() ?? "";
 
-Console.Write("Prijs per stuk: ");
-decimal prijs_per_stuk = decimal.Parse(Console.ReadLine() ?? "");
+decimal prijs_per_stuk;
 
-Console.Write("Aantal: ");
-int aantal = int.Parse(Console.ReadLine() ?? "");
+while (true)
+{
+    Console.Write("Prijs per stuk: ");
+    string prijs_invoer = Console.ReadLine() ?? "";
+
+    if (decimal.TryParse(prijs_invoer, out prijs_per_stuk))
+    {
+        if (prijs_per_stuk > 0)
+        {
+            break;
+        }
+        else
+        {
+            Console.WriteLine("De prijs moet groter zijn dan 0.");
+        }
+    }
+    else
+    {
+        Console.WriteLine("Ongeldige invoer. Voer een geldig bedrag in.");
+    }
+}
+
+int aantal;
+
+while (true)
+{
+    Console.Write("Aantal: ");
+    string aantal_invoer = Console.ReadLine() ?? "";
+
+    if (int.TryParse(aantal_invoer, out aantal))
+    {
+        if (aantal > 0)
+        {
+            break;
+        }
+
+        Console.WriteLine("Het aantal moet groter zijn dan 0.");
+    }
+    else
+    {
+        Console.WriteLine("Ongeldige invoer. Voer een geheel getal in.");
+    }
+}
 
 decimal subtotaal = BerekenSubtotaal(prijs_per_stuk, aantal);
 decimal korting = Berekenkorting(0, subtotaal);
@@ -23,6 +63,8 @@ decimal bedrag_excl = subtotaal - korting;
 decimal bedrag_BTW = BerekenBTW(bedrag_excl);
 
 decimal bedrag_totaal = BerekenTotaal(bedrag_excl, bedrag_BTW);
+
+ToonKassabon(productnaam, prijs_per_stuk, aantal, subtotaal, korting, bedrag_BTW, bedrag_totaal);
 
 
 static decimal BerekenSubtotaal(decimal prijs_per_stuk, int aantal)
@@ -51,10 +93,8 @@ static decimal BerekenBTW(decimal bedrag_excl)
 
 static decimal BerekenTotaal(decimal bedrag_excl, decimal bedrag_BTW)
 {
-   return bedrag_excl + bedrag_BTW;
+    return bedrag_excl + bedrag_BTW;
 }
-
-ToonKassabon(productnaam, prijs_per_stuk, aantal, subtotaal, korting, bedrag_BTW, bedrag_totaal);
 
 static void ToonKassabon(string productnaam, decimal prijs_per_stuk, int aantal, decimal subtotaal, decimal korting, decimal bedrag_BTW, decimal bedrag_totaal)
 {
